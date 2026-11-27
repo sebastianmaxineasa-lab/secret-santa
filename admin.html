@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organizator · Secret Santa</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#8C1C2C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C1C2C'/%3E%3Cpath d='M20 18h24l8 9v27H12V27z' fill='%23D8B27E'/%3E%3Ccircle cx='32' cy='27' r='4' fill='%238C1C2C'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+  <div id="demo-bar" class="demo-bar" hidden>
+    <p><strong>Mod demonstrativ.</strong> Datele rămân doar în acest browser. Parola de organizator e <strong>demo</strong>; participanții de test au PIN-ul <strong>1234</strong>.</p>
+    <div class="demo-actions">
+      <button type="button" data-action="demo-seed">Adaugă 6 participanți de test</button>
+      <button type="button" data-action="demo-reset">Golește datele demo</button>
+    </div>
+  </div>
+
+  <main class="admin-page" id="app">
+    <p class="loading">Se încarcă…</p>
+  </main>
+
+  <script src="config.js?v=2"></script>
+  <script src="assets/core.js?v=2"></script>
+  <script src="assets/api.js?v=2"></script>
+  <script src="assets/admin.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secret Santa</title>
+  <meta name="description" content="Înscrie-te la Secret Santa și trage la sorți persoana căreia îi faci cadou.">
+  <meta name="theme-color" content="#8C1C2C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C1C2C'/%3E%3Cpath d='M20 18h24l8 9v27H12V27z' fill='%23D8B27E'/%3E%3Ccircle cx='32' cy='27' r='4' fill='%238C1C2C'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+  <div id="demo-bar" class="demo-bar" hidden>
+    <p><strong>Mod demonstrativ.</strong> Datele rămân doar în acest browser. Pagina organizatorului e <a href="admin.html">admin.html</a>, cu parola <strong>demo</strong>.</p>
+  </div>
+
+  <main class="page">
+    <header class="intro-head">
+      <h1 class="event-title" id="event-title">Secret Santa</h1>
+      <p class="event-state" id="event-state">Se încarcă…</p>
+    </header>
+
+    <section class="intro-info" aria-label="Despre eveniment">
+      <dl class="facts" id="facts" hidden></dl>
+      <p class="organizer-note" id="organizer-note" hidden></p>
+
+      <section class="people" aria-labelledby="people-title">
+        <h2 id="people-title">Pe listă</h2>
+        <ul class="people-list" id="people-list"></ul>
+        <p class="people-empty" id="people-empty" hidden>Încă nu s-a înscris nimeni. Poți fi primul.</p>
+      </section>
+
+      <p class="organizer-link">Organizezi evenimentul? <a href="admin.html">Intră pe pagina organizatorului</a>.</p>
+    </section>
+
+    <div class="panel-wrap">
+      <section class="panel" aria-label="Înscriere și tragere la sorți">
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" id="tab-join" aria-controls="view-join" aria-selected="true">Mă înscriu</button>
+          <button class="tab" role="tab" id="tab-draw" aria-controls="view-draw" aria-selected="false" tabindex="-1">Trag la sorți</button>
+        </div>
+        <div class="panel-body" role="tabpanel" id="view-join" aria-labelledby="tab-join"></div>
+        <div class="panel-body" role="tabpanel" id="view-draw" aria-labelledby="tab-draw" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="visually-hidden" aria-live="polite" id="announcer"></div>
+
+  <script src="config.js?v=2"></script>
+  <script src="assets/core.js?v=2"></script>
+  <script src="assets/api.js?v=2"></script>
+  <script src="assets/app.js?v=2"></script>
+</body>
+</html>
